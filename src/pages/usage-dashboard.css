@@ -4,4 +4,13 @@
 
 .usage-login input { padding: 10px 12px; border: 1px solid #537868; border-radius: 5px; background: #fff; color: #10271e; }
 
+/* Vault bridge — the dashboard -> Vault "Reveal" surface */
+.usage-page .vault-bridge{border-left:3px solid #7de2ba;background:linear-gradient(100deg,#163d2f,#122c23 72%)}
+.usage-page .vault-bridge-kicker{font:11px/1.8 monospace;letter-spacing:.16em;text-transform:uppercase;color:#7de2ba;margin:0}
+.usage-page .vault-bridge h2{margin:6px 0 8px}
+.usage-page .vault-bridge-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:18px}
+.usage-page a.vault-bridge-cta{display:inline-block;margin:0;background:#7de2ba;color:#06231a;font-weight:600;text-decoration:none;border-radius:6px;padding:11px 18px}
+.usage-page a.vault-bridge-cta:hover{background:#8be5bd}
+.usage-page .vault-bridge-dismiss{border:1px solid #537868;border-radius:6px;padding:11px 16px;background:#152e25;color:#eff9f3;cursor:pointer}
+
 .model-chart-rows{list-style:none;padding:0;margin:0;display:grid;gap:24px}.model-chart-rows h3{font-size:16px;margin:0 0 10px;overflow-wrap:anywhere}.model-chart-series{margin-top:10px}.model-chart-label{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:13px;margin-bottom:6px}.model-chart-label strong{font-variant-numeric:tabular-nums}.model-chart-track{height:14px;background:#203d32;border-radius:3px;overflow:hidden}.model-chart-bar{height:100%;transition:width .3s ease}.model-chart-bar.series-0{background:#7de2ba}.model-chart-bar.series-1{background:#c7e7d8}.model-chart-scale{font-size:12px;text-align:right}@media(prefers-reduced-motion:reduce){.model-chart-bar{transition:none}}
